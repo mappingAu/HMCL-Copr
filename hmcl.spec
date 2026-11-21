@@ -4,7 +4,7 @@
 # .deb package (launcher, .desktop file, icon).
 
 Name:           hmcl
-Version:        3.16.4
+Version:        3.17.2
 Release:        1%{?dist}
 Summary:        Hello Minecraft! Launcher
 License:        GPL-3.0-or-later
@@ -72,6 +72,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/hmcl-stable.desktop
 %{_datadir}/icons/hicolor/256x256/apps/hmcl-stable.png
 
 %changelog
+* Sat Nov 21 2026 HMCL Copr automation <noreply@github.com> - 3.17.2-1
+- Update to HMCL 3.17.2
+
 * Sun Oct 25 2026 HMCL Copr automation <noreply@github.com> - 3.16.4-1
 - Update to HMCL 3.16.4
 
